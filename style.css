@@ -1,0 +1,53 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.space{
+    width: 200px;
+    height: 200px;
+    position: relative;
+}
+
+.earth{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(114, 88, 55);
+    border-radius: 50%;
+}
+
+.orbit{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    animation: orbit 5s linear infinite;
+}
+
+.moon{
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    top: 0; /* Positions the top edge at the top of the container */
+    left: 50%; /*Place the element's left edge at the horizontal center point of the parent.*/
+    transform: translateX(-50%); /*move the element to the left by 50% of the element's own width.*/
+    background-color: rgb(200, 200, 200);
+    border-radius: 50%;
+}
+
+@keyframes orbit{
+    0%{
+        transform: rotate(0deg) translate(-50%, -50%);
+    }
+
+    100%{
+        transform: rotate(360deg) translate(-50%, -50%);
+    }
+}
